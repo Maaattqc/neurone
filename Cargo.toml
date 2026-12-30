@@ -1,0 +1,18 @@
+[package]
+name = "neurone"
+version = "1.0.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "UCI chess engine in Rust, derived from Stockfish"
+readme = "README.md"
+publish = false
+
+[features]
+# AVX-VNNI: Intel Core 12th generation and later, AMD Zen 5.
+vnni = []
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"

@@ -1,0 +1,6 @@
+Neurone
+  Maaattqc: direction
+  Claude, an AI model made by Anthropic: code and tests
+
+Neurone is derived from Stockfish, whose authors are listed in cpp/stockfish/AUTHORS.
+Ideas taken from other engines and people are credited in CHANGES.md.
